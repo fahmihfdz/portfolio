@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { MapPin, Code2, ChevronDown } from 'lucide-react';
-import { useLang } from '../contexts/LangContext';
+import { useLang } from '../hooks/useLang';
+import type { Translations } from '../i18n/translations';
 
 const rolesEn = [
   'Junior Web Developer',
@@ -33,8 +34,10 @@ function TypingText({ texts }: { texts: string[] }) {
     } else if (deleting && displayed.length > 0) {
       timeout = setTimeout(() => setDisplayed(displayed.slice(0, -1)), 40);
     } else {
-      setDeleting(false);
-      setIdx(i => i + 1);
+      timeout = setTimeout(() => {
+        setDeleting(false);
+        setIdx(i => i + 1);
+      }, 0);
     }
 
     return () => clearTimeout(timeout);
@@ -182,7 +185,12 @@ export default function Hero() {
   );
 }
 
-function IDCard({ t }: { t: any }) {
+const BARCODE_BARS = Array.from({ length: 40 }, (_, i) => ({
+  width: (i * 7 + 3) % 3 === 0 ? '2px' : '1px',
+  height: `${60 + ((i * 17 + 11) % 41)}%`,
+}));
+
+function IDCard({ t }: { t: Translations }) {
   return (
     <div className="id-card relative w-64 md:w-72" style={{ perspective: '1000px' }}>
       {/* Lanyard string */}
@@ -253,14 +261,11 @@ function IDCard({ t }: { t: any }) {
         {/* Barcode */}
         <div className="px-4 pb-4">
           <div className="h-8 flex items-center gap-px justify-center opacity-40">
-            {Array.from({ length: 40 }).map((_, i) => (
+            {BARCODE_BARS.map((bar, i) => (
               <div
                 key={i}
                 className="bg-gold"
-                style={{
-                  width: Math.random() > 0.5 ? '2px' : '1px',
-                  height: `${60 + Math.random() * 40}%`,
-                }}
+                style={bar}
               />
             ))}
           </div>

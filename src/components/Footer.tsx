@@ -1,5 +1,5 @@
 import { Terminal, GitBranch, Link } from "lucide-react";
-import { useLang } from "../contexts/LangContext";
+import { useLang } from "../hooks/useLang";
 
 const InstagramIcon = ({ size = 14 }: { size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="#888888">

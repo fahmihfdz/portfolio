@@ -1,17 +1,17 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 
 export function useDownloadTracker() {
-  const [count, setCount] = useState(0);
-
-  useEffect(() => {
+  const [count, setCount] = useState<number>(() => {
     const saved = localStorage.getItem('cv_download_count');
-    if (saved) setCount(parseInt(saved));
-  }, []);
+    return saved ? parseInt(saved, 10) || 0 : 0;
+  });
 
   const trackDownload = () => {
-    const newCount = count + 1;
-    setCount(newCount);
-    localStorage.setItem('cv_download_count', String(newCount));
+    setCount((prev) => {
+      const newCount = prev + 1;
+      localStorage.setItem('cv_download_count', String(newCount));
+      return newCount;
+    });
   };
 
   return { count, trackDownload };

@@ -2,7 +2,7 @@ import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
 import { User, Briefcase, GraduationCap, Coffee } from "lucide-react";
 import { useDownloadTracker } from "../hooks/useDownloadTracker";
-import { useLang } from "../contexts/LangContext";
+import { useLang } from "../hooks/useLang";
 
 export default function About() {
   const ref = useRef<HTMLDivElement>(null);

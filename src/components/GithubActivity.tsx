@@ -1,7 +1,7 @@
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
 import { SectionHeader } from "./About";
-import { useThemeContext } from "../contexts/ThemeContext";
+import { useThemeContext } from "../hooks/useThemeContext";
 
 export default function GithubActivity() {
   const { theme } = useThemeContext();

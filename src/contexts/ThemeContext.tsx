@@ -1,11 +1,6 @@
-import { createContext, useContext } from 'react';
 import type { ReactNode } from 'react';
 import { useTheme } from '../hooks/useTheme';
-
-const ThemeContext = createContext<{
-  theme: 'dark' | 'light';
-  toggle: () => void;
-}>({ theme: 'dark', toggle: () => {} });
+import { ThemeContext } from './theme-context';
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
   const { theme, toggle } = useTheme();
@@ -15,5 +10,3 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
     </ThemeContext.Provider>
   );
 }
-
-export const useThemeContext = () => useContext(ThemeContext);

@@ -1,8 +1,8 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Terminal, Moon, Sun } from "lucide-react";
-import { useThemeContext } from "../contexts/ThemeContext";
-import { useLang } from "../contexts/LangContext";
+import { useThemeContext } from "../hooks/useThemeContext";
+import { useLang } from "../hooks/useLang";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);

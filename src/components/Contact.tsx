@@ -3,7 +3,7 @@ import { motion, useInView } from "framer-motion";
 import { Mail, GitBranch, Link, Send, Terminal } from "lucide-react";
 import { SectionHeader } from "./About";
 import emailjs from "@emailjs/browser";
-import { useLang } from "../contexts/LangContext";
+import { useLang } from "../hooks/useLang";
 
 emailjs.init(import.meta.env.VITE_EMAILJS_PUBLIC_KEY);
 const InstagramIcon = ({ size = 14 }: { size?: number }) => (
@@ -62,7 +62,7 @@ export default function Contact() {
       setSent(true);
       setForm({ name: "", email: "", message: "" });
       setTimeout(() => setSent(false), 4000);
-    } catch (err) {
+    } catch {
       setError("Failed to send. Please try again.");
     } finally {
       setLoading(false);

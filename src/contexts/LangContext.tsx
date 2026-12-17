@@ -1,17 +1,8 @@
-import { createContext, useContext, useState } from 'react';
+import { useState } from 'react';
 import type { ReactNode } from 'react';
 import { translations } from '../i18n/translations';
 import type { Lang } from '../i18n/translations';
-
-const LangContext = createContext<{
-  lang: Lang;
-  t: typeof translations.en;
-  toggle: () => void;
-}>({
-  lang: 'en',
-  t: translations.en,
-  toggle: () => {},
-});
+import { LangContext } from './lang-context';
 
 export function LangProvider({ children }: { children: ReactNode }) {
   const [lang, setLang] = useState<Lang>(() => {
@@ -30,5 +21,3 @@ export function LangProvider({ children }: { children: ReactNode }) {
     </LangContext.Provider>
   );
 }
-
-export const useLang = () => useContext(LangContext);
