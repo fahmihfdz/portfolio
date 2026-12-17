@@ -8,6 +8,8 @@ export const translations = {
       portfolio: 'Portfolio',
       contact: 'Contact',
       hire: 'HIRE_ME',
+      switchToLight: 'Switch to Light',
+      switchToDark: 'Switch to Dark',
     },
     hero: {
       greeting: '// Hi, My Name Is',
@@ -18,6 +20,7 @@ export const translations = {
     },
     about: {
       title: 'ABOUT_ME',
+      introPrefix: "I'm",
       role: 'Full Stack Developer',
       bio1: 'A passionate Full Stack Developer with hands-on experience building production-grade web applications. I specialize in both frontend experiences and robust backend systems.',
       bio2: 'My stack revolves around React, TypeScript, and Node.js — delivering performant, scalable solutions that users love.',
@@ -38,9 +41,11 @@ export const translations = {
     },
     skills: {
       title: 'TECH_STACK',
+      proficiency: 'PROFICIENCY_LEVELS',
     },
     github: {
       title: 'GITHUB_ACTIVITY',
+      active: 'Active',
     },
     portfolio: {
       title: 'PORTFOLIO',
@@ -77,6 +82,8 @@ export const translations = {
       portfolio: 'Portofolio',
       contact: 'Kontak',
       hire: 'REKRUT_SAYA',
+      switchToLight: 'Ganti ke Mode Terang',
+      switchToDark: 'Ganti ke Mode Gelap',
     },
     hero: {
       greeting: '// Hai, Nama Saya',
@@ -87,6 +94,7 @@ export const translations = {
     },
     about: {
       title: 'TENTANG_SAYA',
+      introPrefix: 'Saya',
       role: 'Full Stack Developer',
       bio1: 'Seorang Full Stack Developer yang bersemangat dengan pengalaman langsung membangun aplikasi web tingkat produksi. Saya spesialisasi dalam pengalaman frontend dan sistem backend yang tangguh.',
       bio2: 'Stack saya berkisar pada React, TypeScript, dan Node.js — menghadirkan solusi yang performatif dan skalabel yang disukai pengguna.',
@@ -107,9 +115,11 @@ export const translations = {
     },
     skills: {
       title: 'TEKNOLOGI',
+      proficiency: 'TINGKAT_KEAHLIAN',
     },
     github: {
       title: 'AKTIVITAS_GITHUB',
+      active: 'Aktif',
     },
     portfolio: {
       title: 'PORTOFOLIO',

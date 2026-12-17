@@ -1,6 +1,7 @@
-import { useRef } from 'react';
+import { useRef, useState } from 'react';
 import { motion, useInView } from 'framer-motion';
 import { SectionHeader } from './About';
+import { useLang } from '../hooks/useLang';
 
 // Taruh SEBELUM const technologies
 const TechLogo = ({ name, color }: { name: string; color: string }) => {
@@ -117,19 +118,20 @@ const skills = [
   { name: 'Git / GitHub', level: 82 },
 ];
 
-import { useState } from 'react';
+// Skill bar component
 
 export default function Skills() {
   const ref = useRef<HTMLDivElement>(null);
   const inView = useInView(ref, { once: true, margin: '-100px' });
   const [filter, setFilter] = useState('All');
+  const { t } = useLang();
 
   const filtered = filter === 'All' ? technologies : technologies.filter(t => t.category === filter);
 
   return (
     <section id="skills" className="py-24 bg-surface/50 relative" ref={ref}>
       <div className="max-w-6xl mx-auto px-6">
-        <SectionHeader label="TECH_STACK" index="02" inView={inView} />
+        <SectionHeader label={t.skills.title} index="02" inView={inView} />
 
         {/* Category filter */}
         <motion.div
@@ -188,7 +190,7 @@ export default function Skills() {
           transition={{ delay: 0.4 }}
         >
           <h3 className="font-mono text-sm text-gold tracking-widest mb-8">
-            <span className="text-muted">// </span>PROFICIENCY_LEVELS
+            <span className="text-muted">// </span>{t.skills.proficiency}
           </h3>
           <div className="grid md:grid-cols-2 gap-6">
             {skills.map((skill, i) => (

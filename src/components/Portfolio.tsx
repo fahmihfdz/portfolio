@@ -53,7 +53,7 @@ export default function Portfolio() {
   return (
     <section id="portfolio" className="py-24 relative" ref={ref}>
       <div className="max-w-6xl mx-auto px-6">
-        <SectionHeader label="PORTFOLIO" index="04" inView={inView} />
+        <SectionHeader label={t.portfolio.title} index="04" inView={inView} />
 
         {/* Filter */}
         <motion.div

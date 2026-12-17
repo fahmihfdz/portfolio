@@ -2,16 +2,18 @@ import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
 import { SectionHeader } from "./About";
 import { useThemeContext } from "../hooks/useThemeContext";
+import { useLang } from "../hooks/useLang";
 
 export default function GithubActivity() {
   const { theme } = useThemeContext();
+  const { t } = useLang();
   const ref = useRef<HTMLDivElement>(null);
   const inView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
     <section id="github" className="py-24 relative" ref={ref}>
       <div className="max-w-6xl mx-auto px-6">
-        <SectionHeader label="GITHUB_ACTIVITY" index="03" inView={inView} />
+        <SectionHeader label={t.github.title} index="03" inView={inView} />
 
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -83,7 +85,7 @@ export default function GithubActivity() {
               {[
                 { label: "PLATFORM", value: "GitHub" },
                 { label: "USERNAME", value: "@fahmihfdz" },
-                { label: "STATUS", value: "Active" },
+                { label: "STATUS", value: t.github.active },
               ].map((item) => (
                 <div key={item.label} className="font-mono text-xs">
                   <span className="text-muted/50">{item.label}: </span>

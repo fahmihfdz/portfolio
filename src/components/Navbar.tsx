@@ -86,7 +86,7 @@ export default function Navbar() {
           <button
             onClick={toggle}
             className="p-2 border border-border text-muted hover:border-gold/50 hover:text-gold transition-all duration-300"
-            title={theme === "dark" ? "Switch to Light" : "Switch to Dark"}
+            title={theme === "dark" ? t.nav.switchToLight : t.nav.switchToDark}
           >
             {theme === "dark" ? <Sun size={14} /> : <Moon size={14} />}
           </button>

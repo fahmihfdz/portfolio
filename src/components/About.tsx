@@ -20,7 +20,7 @@ export default function About() {
     <section id="about" className="py-24 relative" ref={ref}>
       <div className="max-w-6xl mx-auto px-6">
         {/* Section header */}
-        <SectionHeader label="ABOUT_ME" index="01" inView={inView} />
+        <SectionHeader label={t.about.title} index="01" inView={inView} />
 
         <div className="mt-16 grid lg:grid-cols-2 gap-16 items-start">
           {/* Terminal card */}
@@ -122,7 +122,7 @@ export default function About() {
             <div className="flex items-center gap-3 mb-6">
               <User size={20} className="text-gold" />
               <h3 className="font-mono text-lg text-text">
-                I'm <span className="text-gold">M. Fahmi Hafidz B</span>
+                {t.about.introPrefix} <span className="text-gold">M. Fahmi Hafidz B</span>
               </h3>
             </div>
             <p className="font-mono text-sm text-muted leading-relaxed mb-4">

@@ -248,7 +248,7 @@ function IDCard({ t }: { t: Translations }) {
               ['ID', '#MFH-2026'],
               ['DEPT', 'Engineering'],
               ['STATUS', t.about.available],
-              ['LOC', 'Indramayu, Jawa Barat'],
+              ['LOC', t.hero.location],
             ].map(([key, val]) => (
               <div key={key} className="flex items-center gap-2 font-mono text-xs">
                 <span className="text-gold/60 w-14">{key}:</span>
