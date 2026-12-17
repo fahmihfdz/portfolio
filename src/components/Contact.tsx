@@ -205,14 +205,21 @@ export default function Contact() {
                     onChange={(e) =>
                       setForm((f) => ({ ...f, message: e.target.value }))
                     }
-                    placeholder={t.contact.form.email}
+                    placeholder={t.contact.form.message}
                     required
                     className="w-full bg-bg border border-border focus:border-gold/60 outline-none px-4 py-2.5 font-mono text-sm text-text placeholder:text-muted/30 transition-colors resize-none"
                   />
                 </div>
 
                 {/* Error message */}
-                {error && <p>{t.contact.form.error}</p>}
+                {error && (
+                  <p
+                    role="alert"
+                    className="font-mono text-xs text-red-600 dark:text-red-400"
+                  >
+                    {t.contact.form.error}
+                  </p>
+                )}
 
                 <motion.button
                   type="submit"
