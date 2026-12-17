@@ -16,6 +16,8 @@ interface ProjectItem {
   year: string;
   status: ProjectStatus;
   image: string;
+  imageWidth: number;
+  imageHeight: number;
 }
 
 const projects: ProjectItem[] = [
@@ -26,7 +28,9 @@ const projects: ProjectItem[] = [
     color: '#c9a84c',
     year: '2025',
     status: 'LIVE',
-    image: '/port3.png',
+    image: '/port3.webp',
+    imageWidth: 800,
+    imageHeight: 377,
   },
   {
     id: 2,
@@ -35,7 +39,9 @@ const projects: ProjectItem[] = [
     color: '#22d3ee',
     year: '2025',
     status: 'COMPLETE',
-    image: '/port2.png',
+    image: '/port2.webp',
+    imageWidth: 800,
+    imageHeight: 387,
   },
   {
     id: 3,
@@ -44,7 +50,9 @@ const projects: ProjectItem[] = [
     color: '#4ade80',
     year: '2026',
     status: 'COMPLETE',
-    image: '/port1.png',
+    image: '/port1.webp',
+    imageWidth: 724,
+    imageHeight: 1280,
   },
 ];
 
@@ -142,6 +150,9 @@ function ProjectCard({ project, delay, inView }: { project: ProjectItem; delay: 
     <img
       src={project.image}
       alt={localized.title}
+      width={project.imageWidth}
+      height={project.imageHeight}
+      loading="lazy"
       className="absolute inset-0 w-full h-full object-cover object-top opacity-60 group-hover:opacity-80 group-hover:scale-105 transition-all duration-500"
     />
   ) : (

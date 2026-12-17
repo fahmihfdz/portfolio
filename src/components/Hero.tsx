@@ -214,7 +214,13 @@ function IDCard({ t }: { t: Translations }) {
               style={{ boxShadow: '0 0 20px rgba(201,168,76,0.3)' }}
             >
               <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-gold/10 to-card">
-                <img src="/profil.png"  className="w-full h-full object-cover" />
+                <img
+                  src="/profil.webp"
+                  alt="M. Fahmi Hafidz B"
+                  width={200}
+                  height={200}
+                  className="w-full h-full object-cover"
+                />
               </div>
             </div>
             <div className="absolute -bottom-1 -right-1 w-5 h-5 bg-green rounded-full border-2 border-card flex items-center justify-center">

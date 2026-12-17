@@ -55,6 +55,7 @@ export default function GithubActivity() {
                 <img
                   src="https://ghchart.rshah.org/c9a84c/fahmihfdz"
                   alt="GitHub Contribution Chart"
+                  loading="lazy"
                   className="w-full min-w-[600px] opacity-80 hover:opacity-100 transition-opacity"
                   style={{
                     filter:
@@ -75,12 +76,14 @@ export default function GithubActivity() {
                       : "https://streak-stats.demolab.com?user=fahmihfdz&theme=default&background=ffffff&border=d4d4d4&stroke=c9a84c&ring=c9a84c&fire=c9a84c&currStreakLabel=c9a84c&sideLabels=666666&currStreakNum=1a1a1a&sideNums=1a1a1a&dates=666666"
                   }
                   alt="GitHub Streak"
+                  loading="lazy"
                   className="w-full"
                 />
                 <img
                   key={`langs-${theme}`}
                   src={`https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fahmihfdz&theme=${theme === "dark" ? "dark" : "default"}`}
                   alt="Top Languages"
+                  loading="lazy"
                   className="w-full"
                 />
               </div>
