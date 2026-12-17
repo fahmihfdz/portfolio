@@ -2,8 +2,7 @@ import { useRef, useState } from 'react';
 import { motion, useInView, AnimatePresence } from 'framer-motion';
 import { ExternalLink, GitBranch, Code2 } from 'lucide-react';
 import { SectionHeader } from './About';
-
-const categories = ['All', 'Web Design', 'Development', 'Fullstack', 'API'];
+import { useLang } from '../hooks/useLang';
 
 const projects = [
   {
@@ -41,10 +40,13 @@ const projects = [
   },
 ];
 
+const categories = ['All', ...Array.from(new Set(projects.map(p => p.category)))];
+
 export default function Portfolio() {
   const ref = useRef<HTMLDivElement>(null);
   const inView = useInView(ref, { once: true, margin: '-100px' });
   const [filter, setFilter] = useState('All');
+  const { t } = useLang();
 
   const filtered = filter === 'All' ? projects : projects.filter(p => p.category === filter);
 
@@ -76,13 +78,24 @@ export default function Portfolio() {
         </motion.div>
 
         {/* Grid */}
-        <motion.div layout className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <AnimatePresence mode="popLayout">
-            {filtered.map((project, i) => (
-              <ProjectCard key={project.id} project={project} delay={0.1 * i} inView={inView} />
-            ))}
-          </AnimatePresence>
-        </motion.div>
+        {filtered.length > 0 ? (
+          <motion.div layout className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <AnimatePresence mode="popLayout">
+              {filtered.map((project, i) => (
+                <ProjectCard key={project.id} project={project} delay={0.1 * i} inView={inView} />
+              ))}
+            </AnimatePresence>
+          </motion.div>
+        ) : (
+          <motion.div
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            className="bg-card border border-border p-10 text-center font-mono text-sm text-muted"
+          >
+            <span className="text-gold mr-2">&gt;</span>
+            {t.portfolio.empty}
+          </motion.div>
+        )}
       </div>
     </section>
   );

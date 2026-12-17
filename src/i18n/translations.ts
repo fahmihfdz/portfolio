@@ -44,6 +44,7 @@ export const translations = {
     },
     portfolio: {
       title: 'PORTFOLIO',
+      empty: 'No projects in this category yet.',
     },
     contact: {
       title: 'CONTACT_ME',
@@ -112,6 +113,7 @@ export const translations = {
     },
     portfolio: {
       title: 'PORTOFOLIO',
+      empty: 'Belum ada project di kategori ini.',
     },
     contact: {
       title: 'HUBUNGI_SAYA',
