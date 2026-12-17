@@ -4,13 +4,25 @@ import { ExternalLink, GitBranch, Code2 } from 'lucide-react';
 import { SectionHeader } from './About';
 import { useLang } from '../hooks/useLang';
 
-const projects = [
+type ProjectCategory = 'development' | 'api';
+type ProjectStatus = 'LIVE' | 'COMPLETE';
+type ProjectId = 1 | 2 | 3;
+
+interface ProjectItem {
+  id: ProjectId;
+  tags: string[];
+  category: ProjectCategory;
+  color: string;
+  year: string;
+  status: ProjectStatus;
+  image: string;
+}
+
+const projects: ProjectItem[] = [
   {
     id: 1,
-    title: 'Psychology Information Website',
-    desc: ' Information Website with Javascript, HTML, CSS. Features authentication, cart, Responsive Mobile.',
     tags: ['Javascript', 'HTML', 'CSS', 'Github', 'Vscode'],
-    category: 'Development',
+    category: 'development',
     color: '#c9a84c',
     year: '2025',
     status: 'LIVE',
@@ -18,10 +30,8 @@ const projects = [
   },
   {
     id: 2,
-    title: 'Organization Website',
-    desc: 'Developed this Website, it was with javascript, tailwind,HTML, and figma',
     tags: ['Javascript', 'HTML', 'Tailwind', 'Github', 'Vscode'],
-    category: 'Development',
+    category: 'development',
     color: '#22d3ee',
     year: '2025',
     status: 'COMPLETE',
@@ -29,10 +39,8 @@ const projects = [
   },
   {
     id: 3,
-    title: 'REST API Blog',
-    desc: 'REST API backend for blog application with authentication and post management features.',
     tags: ['Node.js', 'Express.js', 'MongoDB', 'JWT Authentication', 'Postman', 'Github'],
-    category: 'API',
+    category: 'api',
     color: '#4ade80',
     year: '2026',
     status: 'COMPLETE',
@@ -40,15 +48,20 @@ const projects = [
   },
 ];
 
-const categories = ['All', ...Array.from(new Set(projects.map(p => p.category)))];
+type FilterCategory = 'all' | ProjectCategory;
+
+const categories: FilterCategory[] = [
+  'all',
+  ...Array.from(new Set(projects.map(p => p.category))),
+];
 
 export default function Portfolio() {
   const ref = useRef<HTMLDivElement>(null);
   const inView = useInView(ref, { once: true, margin: '-100px' });
-  const [filter, setFilter] = useState('All');
+  const [filter, setFilter] = useState<FilterCategory>('all');
   const { t } = useLang();
 
-  const filtered = filter === 'All' ? projects : projects.filter(p => p.category === filter);
+  const filtered = filter === 'all' ? projects : projects.filter(p => p.category === filter);
 
   return (
     <section id="portfolio" className="py-24 relative" ref={ref}>
@@ -72,7 +85,7 @@ export default function Portfolio() {
                   : 'border-border text-muted hover:border-gold/50 hover:text-text'
               }`}
             >
-              {cat}
+              {t.portfolio.categories[cat]}
             </button>
           ))}
         </motion.div>
@@ -101,7 +114,11 @@ export default function Portfolio() {
   );
 }
 
-function ProjectCard({ project, delay, inView }: { project: typeof projects[0]; delay: number; inView: boolean }) {
+function ProjectCard({ project, delay, inView }: { project: ProjectItem; delay: number; inView: boolean }) {
+  const { t } = useLang();
+  const localized = t.portfolio.items[project.id];
+  const statusLabel = t.portfolio.statuses[project.status];
+
   return (
     <motion.div
       layout
@@ -124,7 +141,7 @@ function ProjectCard({ project, delay, inView }: { project: typeof projects[0]; 
   {project.image ? (
     <img
       src={project.image}
-      alt={project.title}
+      alt={localized.title}
       className="absolute inset-0 w-full h-full object-cover object-top opacity-60 group-hover:opacity-80 group-hover:scale-105 transition-all duration-500"
     />
   ) : (
@@ -152,7 +169,7 @@ function ProjectCard({ project, delay, inView }: { project: typeof projects[0]; 
         background: 'rgba(0,0,0,0.5)',
       }}
     >
-      ● {project.status}
+      ● {statusLabel}
     </span>
   </div>
 
@@ -174,11 +191,11 @@ function ProjectCard({ project, delay, inView }: { project: typeof projects[0]; 
       <div className="p-5">
         <div className="flex items-start justify-between mb-2">
           <h3 className="font-mono font-bold text-sm text-text group-hover:text-gold transition-colors">
-            {project.title}
+            {localized.title}
           </h3>
           <Code2 size={14} className="text-muted flex-shrink-0 mt-0.5" style={{ color: project.color + '80' }} />
         </div>
-        <p className="font-mono text-xs text-muted leading-relaxed mb-4">{project.desc}</p>
+        <p className="font-mono text-xs text-muted leading-relaxed mb-4">{localized.desc}</p>
 
         {/* Tags */}
         <div className="flex flex-wrap gap-1.5">

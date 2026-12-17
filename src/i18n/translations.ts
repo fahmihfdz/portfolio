@@ -17,6 +17,12 @@ export const translations = {
       desc: 'Building scalable web applications with clean code and modern technologies. Passionate about creating seamless digital experiences from frontend to backend. Available for new opportunities.',
       viewWork: 'VIEW_WORK',
       getInTouch: 'GET_IN_TOUCH',
+      roles: [
+        'Junior Web Developer',
+        'Backend Developer',
+        'Frontend Developer',
+        'Cybersecurity Enthusiast',
+      ],
     },
     about: {
       title: 'ABOUT_ME',
@@ -50,6 +56,29 @@ export const translations = {
     portfolio: {
       title: 'PORTFOLIO',
       empty: 'No projects in this category yet.',
+      categories: {
+        all: 'All',
+        development: 'Development',
+        api: 'API',
+      },
+      statuses: {
+        LIVE: 'LIVE',
+        COMPLETE: 'COMPLETE',
+      },
+      items: {
+        1: {
+          title: 'Psychology Information Website',
+          desc: 'Information website built with JavaScript, HTML, and CSS featuring authentication, a cart, and a mobile-responsive layout.',
+        },
+        2: {
+          title: 'Organization Website',
+          desc: 'Organization profile website designed in Figma and developed with JavaScript, Tailwind CSS, and HTML.',
+        },
+        3: {
+          title: 'REST API Blog',
+          desc: 'REST API backend for a blog application with JWT authentication and post management features.',
+        },
+      },
     },
     contact: {
       title: 'CONTACT_ME',
@@ -91,6 +120,12 @@ export const translations = {
       desc: 'Membangun aplikasi web yang skalabel dengan kode bersih dan teknologi modern. Bersemangat menciptakan pengalaman digital yang mulus dari frontend hingga backend. Tersedia untuk peluang baru.',
       viewWork: 'LIHAT_KARYA',
       getInTouch: 'HUBUNGI_SAYA',
+      roles: [
+        'Pengembang Web Junior',
+        'Pengembang Backend',
+        'Pengembang Frontend',
+        'Penggiat Keamanan Siber',
+      ],
     },
     about: {
       title: 'TENTANG_SAYA',
@@ -124,6 +159,29 @@ export const translations = {
     portfolio: {
       title: 'PORTOFOLIO',
       empty: 'Belum ada project di kategori ini.',
+      categories: {
+        all: 'Semua',
+        development: 'Pengembangan',
+        api: 'API',
+      },
+      statuses: {
+        LIVE: 'AKTIF',
+        COMPLETE: 'SELESAI',
+      },
+      items: {
+        1: {
+          title: 'Website Informasi Psikologi',
+          desc: 'Website informasi yang dibangun dengan JavaScript, HTML, dan CSS, dilengkapi fitur autentikasi, keranjang, serta tampilan responsif di perangkat mobile.',
+        },
+        2: {
+          title: 'Website Organisasi',
+          desc: 'Website profil organisasi yang dirancang di Figma dan dikembangkan menggunakan JavaScript, Tailwind CSS, serta HTML.',
+        },
+        3: {
+          title: 'REST API Blog',
+          desc: 'Backend REST API untuk aplikasi blog dengan fitur autentikasi JWT dan pengelolaan postingan.',
+        },
+      },
     },
     contact: {
       title: 'HUBUNGI_SAYA',

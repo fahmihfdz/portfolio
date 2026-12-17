@@ -4,20 +4,6 @@ import { MapPin, Code2, ChevronDown } from 'lucide-react';
 import { useLang } from '../hooks/useLang';
 import type { Translations } from '../i18n/translations';
 
-const rolesEn = [
-  'Junior Web Developer',
-  'Backend Developer',
-  'Frontend Developer',
-  'Cybersecurity Enthusiast',
-];
-
-const rolesId = [
-  'Junior Web Developer',
-  'Backend Developer',
-  'Frontend Developer',
-  'Cybersecurity Enthusiast',
-];
-
 function TypingText({ texts }: { texts: string[] }) {
   const [idx, setIdx] = useState(0);
   const [displayed, setDisplayed] = useState('');
@@ -52,7 +38,7 @@ function TypingText({ texts }: { texts: string[] }) {
 }
 
 export default function Hero() {
-  const { t, lang } = useLang();
+  const { t } = useLang();
 
   return (
     <section
@@ -108,7 +94,7 @@ export default function Hero() {
               className="font-mono text-base md:text-lg text-muted mb-6 h-8"
             >
               <span className="text-muted mr-2">{'>'}</span>
-              <TypingText texts={lang === 'en' ? rolesEn : rolesId} />
+              <TypingText texts={t.hero.roles} />
             </motion.div>
 
             <motion.p
