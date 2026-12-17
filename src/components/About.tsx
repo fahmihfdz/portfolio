@@ -129,10 +129,10 @@ export default function About() {
               {t.about.bio1}
             </p>
             <p className="font-mono text-sm text-muted leading-relaxed mb-4">
-              <p>{t.about.bio2}</p>
+              {t.about.bio2}
             </p>
             <p className="font-mono text-sm text-muted leading-relaxed mb-8">
-              <p>{t.about.bio3}</p>
+              {t.about.bio3}
             </p>
 
             {/* What I do */}
