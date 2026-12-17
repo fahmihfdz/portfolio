@@ -11,7 +11,7 @@ export default function GithubActivity() {
   return (
     <section id="github" className="py-24 relative" ref={ref}>
       <div className="max-w-6xl mx-auto px-6">
-        <SectionHeader label="GITHUB_ACTIVITY" index="05" inView={inView} />
+        <SectionHeader label="GITHUB_ACTIVITY" index="03" inView={inView} />
 
         <motion.div
           initial={{ opacity: 0, y: 30 }}

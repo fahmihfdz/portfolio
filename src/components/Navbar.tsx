@@ -23,7 +23,7 @@ export default function Navbar() {
   useEffect(() => {
     const onScroll = () => {
       setScrolled(window.scrollY > 40);
-      const sections = ["home", "about", "skills", "portfolio", "contact"];
+      const sections = ["home", "about", "skills", "github", "portfolio", "contact"];
       for (const id of sections.reverse()) {
         const el = document.getElementById(id);
         if (el && window.scrollY >= el.offsetTop - 120) {
