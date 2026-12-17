@@ -176,6 +176,23 @@ export const translations = {
     footer: {
       rights: '© 2026 M. Fahmi Hafidz B — All rights reserved.',
     },
+    commandPalette: {
+      title: 'command_palette.sh',
+      placeholder: 'Type a command or jump to section...',
+      openHint: 'Command Palette (Ctrl+K)',
+      sectionsGroup: 'NAVIGATE',
+      actionsGroup: 'ACTIONS',
+      noResults: 'No matching commands.',
+      escHint: 'ESC to close',
+      enterHint: '↵ to run',
+      actions: {
+        toggleTheme: 'Toggle Dark / Light Mode',
+        toggleLang: 'Switch Language (EN / ID)',
+        downloadCv: 'Download CV (PDF)',
+        copyEmail: 'Copy Email Address',
+        copiedEmail: 'Email copied!',
+      },
+    },
   },
 
   id: {
@@ -354,6 +371,23 @@ export const translations = {
     },
     footer: {
       rights: '© 2026 M. Fahmi Hafidz B — Semua hak dilindungi.',
+    },
+    commandPalette: {
+      title: 'command_palette.sh',
+      placeholder: 'Ketik perintah atau lompat ke bagian...',
+      openHint: 'Command Palette (Ctrl+K)',
+      sectionsGroup: 'NAVIGASI',
+      actionsGroup: 'AKSI_CEPAT',
+      noResults: 'Perintah tidak ditemukan.',
+      escHint: 'ESC untuk tutup',
+      enterHint: '↵ untuk jalankan',
+      actions: {
+        toggleTheme: 'Ganti Mode Gelap / Terang',
+        toggleLang: 'Ganti Bahasa (ID / EN)',
+        downloadCv: 'Unduh CV (PDF)',
+        copyEmail: 'Salin Alamat Email',
+        copiedEmail: 'Email disalin!',
+      },
     },
   },
 };

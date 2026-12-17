@@ -1,10 +1,14 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, Terminal, Moon, Sun } from "lucide-react";
+import { Menu, X, Terminal, Moon, Sun, Command } from "lucide-react";
 import { useThemeContext } from "../hooks/useThemeContext";
 import { useLang } from "../hooks/useLang";
 
-export default function Navbar() {
+export default function Navbar({
+  onOpenCommandPalette,
+}: {
+  onOpenCommandPalette: () => void;
+}) {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState("home");
@@ -12,7 +16,13 @@ export default function Navbar() {
   const { lang, t, toggle: toggleLang } = useLang();
 
   const navLinks = [
-    { label: t.nav.home,       href: "#home" },
+    { label: t.nav.about,      href: "#about" },
+    { label: t.nav.experience, href: "#experience" },
+    { label: t.nav.portfolio,  href: "#portfolio" },
+    { label: t.nav.contact,    href: "#contact" },
+  ];
+
+  const mobileLinks = [
     { label: t.nav.about,      href: "#about" },
     { label: t.nav.experience, href: "#experience" },
     { label: t.nav.skills,     href: "#skills" },
@@ -64,7 +74,7 @@ export default function Navbar() {
         </a>
 
         {/* Desktop nav */}
-        <ul className="hidden md:flex items-center gap-5 lg:gap-7">
+        <ul className="hidden md:flex items-center gap-7 lg:gap-8">
           {navLinks.map((link) => (
             <li key={link.href}>
               <a
@@ -83,9 +93,23 @@ export default function Navbar() {
         </ul>
 
         <div className="flex items-center gap-2">
+          {/* Command palette trigger */}
+          <button
+            type="button"
+            onClick={onOpenCommandPalette}
+            aria-label={t.commandPalette.openHint}
+            title={t.commandPalette.openHint}
+            className="flex items-center gap-1.5 px-2.5 py-2 border border-border text-muted hover:border-gold/50 hover:text-gold transition-all duration-300 font-mono text-xs"
+          >
+            <Command size={13} />
+            <span className="hidden sm:inline text-[11px]">K</span>
+          </button>
+
           {/* Lang toggle */}
           <button
+            type="button"
             onClick={toggleLang}
+            aria-label="Toggle language"
             className="p-2 border border-border text-muted hover:border-gold/50 hover:text-gold transition-all duration-300 font-mono text-xs tracking-wider"
           >
             {lang === "en" ? "ID" : "EN"}
@@ -93,7 +117,9 @@ export default function Navbar() {
 
           {/* Theme toggle */}
           <button
+            type="button"
             onClick={toggle}
+            aria-label={theme === "dark" ? t.nav.switchToLight : t.nav.switchToDark}
             className="p-2 border border-border text-muted hover:border-gold/50 hover:text-gold transition-all duration-300"
             title={theme === "dark" ? t.nav.switchToLight : t.nav.switchToDark}
           >
@@ -110,7 +136,9 @@ export default function Navbar() {
 
           {/* Mobile burger */}
           <button
+            type="button"
             onClick={() => setOpen(!open)}
+            aria-label="Toggle navigation menu"
             className="md:hidden text-gold p-1"
           >
             {open ? <X size={20} /> : <Menu size={20} />}
@@ -128,7 +156,7 @@ export default function Navbar() {
             className="md:hidden bg-surface border-b border-border overflow-hidden"
           >
             <ul className="px-6 py-4 flex flex-col gap-4">
-              {navLinks.map((link) => (
+              {mobileLinks.map((link) => (
                 <li key={link.href}>
                   <a
                     href={link.href}
