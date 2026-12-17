@@ -27,8 +27,8 @@ export const translations = {
     about: {
       title: 'ABOUT_ME',
       introPrefix: "I'm",
-      role: 'Full Stack Developer',
-      bio1: 'A passionate Full Stack Developer with hands-on experience building production-grade web applications. I specialize in both frontend experiences and robust backend systems.',
+      role: 'Junior Web Developer',
+      bio1: 'A passionate Junior Web Developer with hands-on experience building responsive and functional web applications. I work across both frontend interfaces and backend APIs.',
       bio2: 'My stack revolves around React, TypeScript, and Node.js — delivering performant, scalable solutions that users love.',
       bio3: 'I believe in writing clean, maintainable code and staying up to date with the latest technologies. Always eager to take on new challenges and contribute to meaningful projects.',
       download: 'DOWNLOAD_CV.pdf',
@@ -130,8 +130,8 @@ export const translations = {
     about: {
       title: 'TENTANG_SAYA',
       introPrefix: 'Saya',
-      role: 'Full Stack Developer',
-      bio1: 'Seorang Full Stack Developer yang bersemangat dengan pengalaman langsung membangun aplikasi web tingkat produksi. Saya spesialisasi dalam pengalaman frontend dan sistem backend yang tangguh.',
+      role: 'Junior Web Developer',
+      bio1: 'Seorang Junior Web Developer yang bersemangat dengan pengalaman membangun aplikasi web yang responsif dan fungsional. Saya terbiasa mengerjakan tampilan frontend maupun sistem backend.',
       bio2: 'Stack saya berkisar pada React, TypeScript, dan Node.js — menghadirkan solusi yang performatif dan skalabel yang disukai pengguna.',
       bio3: 'Saya percaya dalam menulis kode yang bersih dan mudah dipelihara serta selalu mengikuti perkembangan teknologi terbaru. Selalu bersemangat menghadapi tantangan baru.',
       download: 'UNDUH_CV.pdf',

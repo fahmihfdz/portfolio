@@ -54,7 +54,7 @@ export default function About() {
                   },
                   {
                     key: "role",
-                    val: '"Junior Web Developer"',
+                    val: `"${t.about.role}"`,
                     color: "text-cyan",
                   },
                   {

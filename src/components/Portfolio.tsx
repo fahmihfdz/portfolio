@@ -21,7 +21,7 @@ interface ProjectItem {
 const projects: ProjectItem[] = [
   {
     id: 1,
-    tags: ['Javascript', 'HTML', 'CSS', 'Github', 'Vscode'],
+    tags: ['JavaScript', 'HTML', 'CSS', 'GitHub', 'VS Code'],
     category: 'development',
     color: '#c9a84c',
     year: '2025',
@@ -30,7 +30,7 @@ const projects: ProjectItem[] = [
   },
   {
     id: 2,
-    tags: ['Javascript', 'HTML', 'Tailwind', 'Github', 'Vscode'],
+    tags: ['JavaScript', 'HTML', 'Tailwind CSS', 'GitHub', 'VS Code'],
     category: 'development',
     color: '#22d3ee',
     year: '2025',
@@ -39,7 +39,7 @@ const projects: ProjectItem[] = [
   },
   {
     id: 3,
-    tags: ['Node.js', 'Express.js', 'MongoDB', 'JWT Authentication', 'Postman', 'Github'],
+    tags: ['Node.js', 'Express.js', 'MongoDB', 'JWT Authentication', 'Postman', 'GitHub'],
     category: 'api',
     color: '#4ade80',
     year: '2026',
