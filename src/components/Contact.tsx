@@ -68,7 +68,7 @@ export default function Contact() {
   return (
     <section id="contact" className="py-24 bg-surface/50 relative" ref={ref}>
       <div className="max-w-6xl mx-auto px-6">
-        <SectionHeader label={t.contact.title} index="05" inView={inView} />
+        <SectionHeader label={t.contact.title} index="06" inView={inView} />
 
         <div className="grid lg:grid-cols-2 gap-12 mt-16">
           {/* Left: Info */}

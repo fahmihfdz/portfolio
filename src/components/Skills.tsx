@@ -129,9 +129,9 @@ export default function Skills() {
   const filtered = filter === 'All' ? technologies : technologies.filter(t => t.category === filter);
 
   return (
-    <section id="skills" className="py-24 bg-surface/50 relative" ref={ref}>
+    <section id="skills" className="py-24 relative" ref={ref}>
       <div className="max-w-6xl mx-auto px-6">
-        <SectionHeader label={t.skills.title} index="02" inView={inView} />
+        <SectionHeader label={t.skills.title} index="03" inView={inView} />
 
         {/* Category filter */}
         <motion.div

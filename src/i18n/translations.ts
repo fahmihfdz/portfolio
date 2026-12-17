@@ -3,6 +3,7 @@ export const translations = {
     nav: {
       home: 'Home',
       about: 'About',
+      experience: 'Experience',
       skills: 'Skills',
       github: 'GitHub',
       portfolio: 'Portfolio',
@@ -48,6 +49,81 @@ export const translations = {
     skills: {
       title: 'TECH_STACK',
       proficiency: 'PROFICIENCY_LEVELS',
+    },
+    experience: {
+      title: 'EXPERIENCE_&_EDUCATION',
+      sections: {
+        experience: 'Experience',
+        education: 'Education',
+        certifications: 'Certifications',
+      },
+      filters: {
+        all: 'All',
+        internship: 'Internship',
+        organization: 'Organization',
+        freelance: 'Freelance',
+      },
+      badges: {
+        current: 'Current',
+        remote: 'Remote',
+      },
+      emptyExperience: 'No entries in this category yet.',
+      emptyCerts: 'No certifications listed yet. Credentials will be added here.',
+      viewCredential: 'Verify',
+      education: {
+        umc: {
+          degree: 'Informatics Engineering',
+          period: '2023 - Present',
+        },
+        masp: {
+          degree: 'Madrasah Aliyah (Senior High School)',
+          period: '2020 - 2023',
+        },
+      },
+      items: {
+        pertamina: {
+          role: 'IT Intern — Security Operations Center (SOC) Analyst',
+          period: 'Nov 2026 - Present',
+          description:
+            'Supported IT Security Operations Center (SOC) monitoring, analyzed potential security alerts, and assisted incident triage.',
+        },
+        popsurvey: {
+          role: 'Campus Ambassador (Internship)',
+          period: 'Jul 2026 - Aug 2026',
+          description:
+            'Represented PopSurvey by Populix on campus remotely and drove student community participation in surveys.',
+        },
+        myskill: {
+          role: 'Campus Ambassador (Internship)',
+          period: 'Jun 2026 - Sep 2026',
+          description:
+            'Served remotely as a Campus Ambassador for MySkill, introducing skill-development and career programs to students.',
+        },
+        trusmi: {
+          role: 'IT Programming Intern',
+          period: 'May 2026 - Jul 2026',
+          description:
+            'Contributed to application development and programming tasks in the IT Programming division at Trusmi Group.',
+        },
+        'umc-lppm': {
+          role: 'Frontend Developer Intern — LPPM System',
+          period: 'Jan 2026 - Present',
+          description:
+            'Built and improved frontend interfaces for the LPPM (Institute for Research and Community Service) system at UMC.',
+        },
+        'olimpiade-tik': {
+          role: 'Competition Judge (Freelance)',
+          period: 'Oct 2024 - Nov 2024',
+          description:
+            'Evaluated participant submissions and served as a judge for the National ICT & Informatics Olympiad.',
+        },
+        'ukm-olahraga': {
+          role: 'Vice Chairperson',
+          period: '',
+          description:
+            'Co-led the Student Sports Activity Unit (UKM Olahraga) at Universitas Muhammadiyah Cirebon, coordinating member programs and activities.',
+        },
+      },
     },
     github: {
       title: 'GITHUB_ACTIVITY',
@@ -106,6 +182,7 @@ export const translations = {
     nav: {
       home: 'Beranda',
       about: 'Tentang',
+      experience: 'Pengalaman',
       skills: 'Keahlian',
       github: 'GitHub',
       portfolio: 'Portofolio',
@@ -151,6 +228,81 @@ export const translations = {
     skills: {
       title: 'TEKNOLOGI',
       proficiency: 'TINGKAT_KEAHLIAN',
+    },
+    experience: {
+      title: 'PENGALAMAN_&_PENDIDIKAN',
+      sections: {
+        experience: 'Pengalaman',
+        education: 'Pendidikan',
+        certifications: 'Sertifikasi',
+      },
+      filters: {
+        all: 'Semua',
+        internship: 'Magang',
+        organization: 'Organisasi',
+        freelance: 'Freelance',
+      },
+      badges: {
+        current: 'Aktif',
+        remote: 'Remote',
+      },
+      emptyExperience: 'Belum ada pengalaman di kategori ini.',
+      emptyCerts: 'Belum ada sertifikasi yang ditambahkan. Daftar sertifikat akan diperbarui di sini.',
+      viewCredential: 'Lihat Kredensial',
+      education: {
+        umc: {
+          degree: 'Teknik Informatika',
+          period: '2023 - Sekarang',
+        },
+        masp: {
+          degree: 'Madrasah Aliyah',
+          period: '2020 - 2023',
+        },
+      },
+      items: {
+        pertamina: {
+          role: 'Magang IT — Security Operations Center (SOC) Analyst',
+          period: 'November 2026 - Sekarang',
+          description:
+            'Mendukung pemantauan Security Operations Center (SOC) di divisi IT, menganalisis alert keamanan, dan membantu penanganan awal insiden.',
+        },
+        popsurvey: {
+          role: 'Magang Campus Ambassador',
+          period: 'Juli 2026 - Agustus 2026',
+          description:
+            'Menjadi perwakilan PopSurvey by Populix secara remote untuk memperkenalkan platform serta mengajak komunitas mahasiswa berpartisipasi dalam survei.',
+        },
+        myskill: {
+          role: 'Magang Campus Ambassador',
+          period: 'Juni 2026 - September 2026',
+          description:
+            'Menjalankan peran Campus Ambassador MySkill secara remote dengan membagikan informasi program pengembangan skill dan karier kepada mahasiswa.',
+        },
+        trusmi: {
+          role: 'Magang IT Programming',
+          period: 'Mei 2026 - Juli 2026',
+          description:
+            'Terlibat langsung dalam pengembangan perangkat lunak dan tugas pemrograman di bagian IT Programming Trusmi Group.',
+        },
+        'umc-lppm': {
+          role: 'Magang Frontend Developer — Sistem LPPM',
+          period: 'Januari 2026 - Sekarang',
+          description:
+            'Mengembangkan antarmuka frontend untuk sistem informasi LPPM (Lembaga Penelitian dan Pengabdian kepada Masyarakat) Universitas Muhammadiyah Cirebon.',
+        },
+        'olimpiade-tik': {
+          role: 'Juri Lomba (Freelance)',
+          period: 'Oktober - November 2024',
+          description:
+            'Menilai karya peserta dan bertugas sebagai juri pada ajang Olimpiade TIK-Informatika tingkat Nasional.',
+        },
+        'ukm-olahraga': {
+          role: 'Wakil Ketua Umum',
+          period: '',
+          description:
+            'Mendampingi ketua dalam memimpin Unit Kegiatan Mahasiswa (UKM) Olahraga Universitas Muhammadiyah Cirebon serta mengoordinasikan program dan kegiatan anggota.',
+        },
+      },
     },
     github: {
       title: 'AKTIVITAS_GITHUB',

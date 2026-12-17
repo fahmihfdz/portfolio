@@ -13,6 +13,7 @@ export default function Footer() {
   const navLinks = [
     { label: t.nav.home, href: "home" },
     { label: t.nav.about, href: "about" },
+    { label: t.nav.experience, href: "experience" },
     { label: t.nav.portfolio, href: "portfolio" },
     { label: t.nav.contact, href: "contact" },
   ];

@@ -11,9 +11,9 @@ export default function GithubActivity() {
   const inView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section id="github" className="py-24 relative" ref={ref}>
+    <section id="github" className="py-24 bg-surface/50 relative" ref={ref}>
       <div className="max-w-6xl mx-auto px-6">
-        <SectionHeader label={t.github.title} index="03" inView={inView} />
+        <SectionHeader label={t.github.title} index="04" inView={inView} />
 
         <motion.div
           initial={{ opacity: 0, y: 30 }}

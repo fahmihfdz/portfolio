@@ -12,18 +12,27 @@ export default function Navbar() {
   const { lang, t, toggle: toggleLang } = useLang();
 
   const navLinks = [
-    { label: t.nav.home,      href: "#home" },
-    { label: t.nav.about,     href: "#about" },
-    { label: t.nav.skills,    href: "#skills" },
-    { label: t.nav.github,    href: "#github" },
-    { label: t.nav.portfolio, href: "#portfolio" },
-    { label: t.nav.contact,   href: "#contact" },
+    { label: t.nav.home,       href: "#home" },
+    { label: t.nav.about,      href: "#about" },
+    { label: t.nav.experience, href: "#experience" },
+    { label: t.nav.skills,     href: "#skills" },
+    { label: t.nav.github,     href: "#github" },
+    { label: t.nav.portfolio,  href: "#portfolio" },
+    { label: t.nav.contact,    href: "#contact" },
   ];
 
   useEffect(() => {
     const onScroll = () => {
       setScrolled(window.scrollY > 40);
-      const sections = ["home", "about", "skills", "github", "portfolio", "contact"];
+      const sections = [
+        "home",
+        "about",
+        "experience",
+        "skills",
+        "github",
+        "portfolio",
+        "contact",
+      ];
       for (const id of sections.reverse()) {
         const el = document.getElementById(id);
         if (el && window.scrollY >= el.offsetTop - 120) {
@@ -55,7 +64,7 @@ export default function Navbar() {
         </a>
 
         {/* Desktop nav */}
-        <ul className="hidden md:flex items-center gap-8">
+        <ul className="hidden md:flex items-center gap-5 lg:gap-7">
           {navLinks.map((link) => (
             <li key={link.href}>
               <a
