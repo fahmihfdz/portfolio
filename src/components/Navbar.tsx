@@ -130,6 +130,15 @@ export default function Navbar() {
                   </a>
                 </li>
               ))}
+              <li className="pt-2">
+                <a
+                  href="#contact"
+                  onClick={() => setOpen(false)}
+                  className="block text-center font-mono text-xs px-4 py-2 border border-gold text-gold hover:bg-gold hover:text-bg transition-all duration-300 tracking-widest"
+                >
+                  {t.nav.hire}
+                </a>
+              </li>
             </ul>
           </motion.div>
         )}

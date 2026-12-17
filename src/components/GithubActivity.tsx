@@ -68,12 +68,18 @@ export default function GithubActivity() {
               {/* Stats */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
                 <img
-                  src="https://streak-stats.demolab.com?user=fahmihfdz&theme=dark&background=161616&border=2a2a2a&stroke=c9a84c&ring=c9a84c&fire=c9a84c&currStreakLabel=c9a84c&sideLabels=888888&currStreakNum=e8e8e8&sideNums=e8e8e8&dates=888888"
+                  key={`streak-${theme}`}
+                  src={
+                    theme === "dark"
+                      ? "https://streak-stats.demolab.com?user=fahmihfdz&theme=dark&background=161616&border=2a2a2a&stroke=c9a84c&ring=c9a84c&fire=c9a84c&currStreakLabel=c9a84c&sideLabels=888888&currStreakNum=e8e8e8&sideNums=e8e8e8&dates=888888"
+                      : "https://streak-stats.demolab.com?user=fahmihfdz&theme=default&background=ffffff&border=d4d4d4&stroke=c9a84c&ring=c9a84c&fire=c9a84c&currStreakLabel=c9a84c&sideLabels=666666&currStreakNum=1a1a1a&sideNums=1a1a1a&dates=666666"
+                  }
                   alt="GitHub Streak"
                   className="w-full"
                 />
                 <img
-                  src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fahmihfdz&theme=dark"
+                  key={`langs-${theme}`}
+                  src={`https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fahmihfdz&theme=${theme === "dark" ? "dark" : "default"}`}
                   alt="Top Languages"
                   className="w-full"
                 />
