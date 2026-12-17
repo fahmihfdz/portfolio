@@ -100,7 +100,7 @@ export default function Contact() {
             <div className="flex items-center gap-3 mb-8 p-4 bg-card border border-border hover:border-gold/30 transition-colors group">
               <Mail size={16} className="text-gold" />
               <a
-                href="fahmihfdzb@gmail.com"
+                href="mailto:fahmihfdzb@gmail.com"
                 className="font-mono text-sm text-muted group-hover:text-gold transition-colors"
               >
                 fahmihfdzb@gmail.com
